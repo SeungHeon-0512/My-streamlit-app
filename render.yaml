@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: music-beat-editor
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    plan: free
